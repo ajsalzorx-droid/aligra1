@@ -1,0 +1,28 @@
+.product { cursor: default; }
+.product-open {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.product-enquire {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 9px 0;
+  color: #6f3028;
+  border-bottom: 1px solid #c99c7675;
+  font-size: 7px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  transition: color .2s, border-color .2s;
+}
+.product-enquire:hover { color: #a66f57; border-color: #a66f57; }
+.product-enquire svg:first-child { color: #338d52; }
+@media (max-width: 650px) {
+  .product-enquire { min-height: 40px; font-size: 7px; }
+}

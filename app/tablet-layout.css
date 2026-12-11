@@ -1,0 +1,23 @@
+@media (min-width: 651px) and (max-width: 900px) {
+  .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 42px 22px; }
+  .collection-grid .product,
+  .collection-grid .product-2,
+  .collection-grid .product-3,
+  .collection-grid .product-4,
+  .collection-grid .product-5 { grid-column: auto; grid-row: auto; width: 100%; margin: 0; }
+  .collection-grid .product-image,
+  .collection-grid .product-wide .product-image,
+  .collection-grid .product-2 .product-image,
+  .collection-grid .product-5 .product-image { height: clamp(300px, 47vw, 420px); }
+  .collection-grid .product-meta h3 { font-size: clamp(23px, 3vw, 28px); }
+  .customize { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); gap: 5%; }
+  .builder { min-width: 0; padding: 27px 24px; }
+  .footer-top { grid-template-columns: minmax(0, 1.2fr) minmax(120px, .8fr) minmax(118px, auto); gap: 12px; }
+  .footer-wordmark { font-size: clamp(62px, 9vw, 82px); white-space: nowrap; }
+  .footer-top > p { font-size: 18px; }
+  .footer-contact span { white-space: nowrap; }
+}
+@media (max-width: 650px) {
+  .collection-grid .product-enquire { margin-top: 8px; }
+  .footer-wordmark { font-size: clamp(64px, 17vw, 100px); }
+}
