@@ -1,0 +1,52 @@
+@media (max-width: 650px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  body { font-size: 14px; }
+
+  .hero-eyebrow { font-size: 8px; letter-spacing: .14em; }
+  .hero h1 { font-size: clamp(46px, 12.6vw, 67px); line-height: .94; }
+  .hero-subtitle { font-size: 14px; line-height: 1.7; }
+  .hero-actions .button, .hero-actions .text-link { font-size: 9px; }
+  .hero-foot { font-size: 8px; }
+
+  .section-heading h2, .story h2, .moments h2, .customize h2, .how h2 {
+    font-size: clamp(49px, 13.2vw, 70px);
+    line-height: .9;
+  }
+  .eyebrow, .section-heading .eyebrow, .moments-head .eyebrow { font-size: 8px; letter-spacing: .14em; }
+  .heading-aside, .moments-head > p { font-size: 12px; line-height: 1.7; }
+  .section-pad { padding-left: 6.5%; padding-right: 6.5%; }
+
+  .product-category { font-size: 8px; }
+  .product-meta h3 { font-size: clamp(22px, 6.4vw, 27px); }
+  .product-view { font-size: 8px; }
+  .product-enquire { font-size: 9px; letter-spacing: .1em; }
+  .collection-bottom > span, .moments-caption { font-size: 7px; line-height: 1.6; }
+
+  .story-copy > p:not(.eyebrow), .customize-intro > p:not(.eyebrow) {
+    font-size: 12px;
+    line-height: 1.85;
+  }
+  .story-copy { padding-left: 8%; padding-right: 8%; }
+
+  .builder { padding: 23px 17px 18px; }
+  .builder-top .eyebrow, .field-label { font-size: 8px; }
+  .builder-top p { font-size: 24px; }
+  .builder-content h3 { font-size: 27px; }
+  .step-caption, .field-hint { font-size: 10px; line-height: 1.6; }
+  .option { min-height: 42px; height: auto; padding: 9px 8px; font-size: 10px; }
+  .field-stack { grid-template-columns: 1fr; gap: 13px; }
+  .field-stack input, .field-stack textarea { font-size: 12px; min-height: 35px; }
+  .review-list { grid-template-columns: 1fr; }
+  .privacy-note, .back-button { font-size: 8px; }
+  .builder-controls .button { min-height: 42px; padding: 0 11px; font-size: 8px; gap: 7px; }
+
+  .how-step h3 { font-size: 23px; }
+  .how-step p { font-size: 10px; line-height: 1.7; }
+  .closing h2 { font-size: clamp(42px, 12.5vw, 72px); line-height: .86; }
+  .closing .eyebrow { font-size: 8px; }
+  .footer-wordmark { font-size: clamp(58px, 16.5vw, 94px); }
+  .footer-bottom { font-size: 7px; }
+  .footer-bottom nav { gap: 8px; font-size: 7px; }
+  .footer-contact { font-size: 7px; }
+  .footer-contact span { font-size: 9px; }
+}

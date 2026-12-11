@@ -12,6 +12,7 @@ import './logo-align.css';
 import './scroll-motion.css';
 import './loader-motion.css';
 import './tablet-layout.css';
+import './mobile-type.css';
 import { brand } from '@/lib/brand';
 
 export const metadata: Metadata = {
