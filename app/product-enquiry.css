@@ -1,4 +1,5 @@
 .product { cursor: default; }
+.product-swipe-note { display: none; }
 .product-open {
   display: block;
   width: 100%;

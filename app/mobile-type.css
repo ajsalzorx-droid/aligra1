@@ -21,6 +21,18 @@
   .product-view { font-size: 8px; }
   .product-enquire { font-size: 9px; letter-spacing: .1em; }
   .collection-bottom > span, .moments-caption { font-size: 7px; line-height: 1.6; }
+  .product-swipe-note { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; padding-right: 6.5%; color: #8d7d73; font-size: 8px; letter-spacing: .12em; }
+  .product-swipe-note span:last-child { display: inline-flex; align-items: center; gap: 4px; color: #6f3028; }
+  .collection-grid { display: flex; flex-direction: row; align-items: stretch; gap: 16px; margin-right: -6.5vw; padding: 0 6.5vw 8px 0; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .collection-grid::-webkit-scrollbar { display: none; }
+  .collection-grid > .product, .collection-grid > .product:nth-child(even), .collection-grid > .product-2, .collection-grid > .product-3, .collection-grid > .product-4, .collection-grid > .product-5 { flex: 0 0 min(82vw, 330px); width: min(82vw, 330px); min-width: 0; margin: 0; align-self: stretch; scroll-snap-align: start; scroll-snap-stop: always; }
+  .collection-grid > .product .product-image, .collection-grid > .product .product-wide .product-image, .collection-grid > .product-2 .product-image, .collection-grid > .product-5 .product-image { height: clamp(285px, 90vw, 365px); }
+  .moments-grid { height: 140vw; max-height: 620px; min-height: 480px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 1.1fr 1fr .78fr; gap: 8px; }
+  .moment-1 { grid-column: 1; grid-row: 1 / span 2; }
+  .moment-2 { grid-column: 2; grid-row: 1; }
+  .moment-3 { grid-column: 2; grid-row: 2; }
+  .moment-4 { grid-column: 1; grid-row: 3; }
+  .moment-5 { display: block; grid-column: 2; grid-row: 3; }
 
   .story-copy > p:not(.eyebrow), .customize-intro > p:not(.eyebrow) {
     font-size: 12px;
