@@ -1,7 +1,9 @@
+const whatsappNumber = '971544084394';
+
 export const brand = {
   name: 'ALEGRA', tagline: 'Not Just Gifts. Beautiful Feelings.',
-  whatsapp: '+971 54 408 4394', whatsappNumber: '971544084394',
-  generalWhatsapp: 'https://wa.me/message/T447K4AUHFPZG1',
+  whatsapp: '+971 54 408 4394', whatsappNumber,
+  generalWhatsapp: `https://wa.me/${whatsappNumber}`,
   colors: { burgundy: '#400910', roseGold: '#C99C76', ivory: '#F8F3EB', blush: '#E9D4D1' },
 };
 
